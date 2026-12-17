@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <g id="c" fill="none" stroke="#1F3F95">
+      <circle r="60" stroke-width="2.4"/><circle r="8" stroke-width="2.4"/>
+      <path stroke-width="1.2" d="M0-8V-60M0 8V60M-8 0H-60M8 0H60M5.7-5.7L42.4-42.4M-5.7 5.7L-42.4 42.4M5.7 5.7L42.4 42.4M-5.7-5.7L-42.4-42.4M2.1-7.7L15.5-58M-2.1 7.7L-15.5 58M7.7 2.1L58 15.5M-7.7-2.1L-58-15.5M7.7-2.1L58-15.5M-7.7 2.1L-58 15.5M2.1 7.7L15.5 58M-2.1-7.7L-15.5-58M4-6.9L30-52M-4 6.9L-30 52M6.9 4L52 30M-6.9-4L-52-30M6.9-4L52-30M-6.9 4L-52 30M4 6.9L30 52M-4-6.9L-30-52"/>
+    </g>
+  </defs>
+  <use href="#c" transform="translate(1120 560) scale(4)" opacity=".035"/>
+  <use href="#c" transform="translate(60 1380) scale(3)" opacity=".03"/>
+  <path d="M-50 900 C 300 820, 700 1000, 1250 860" stroke="#F58220" stroke-opacity=".06" stroke-width="60" fill="none"/>
+  <path d="M-50 980 C 320 910, 720 1080, 1250 950" stroke="#0E9F5A" stroke-opacity=".05" stroke-width="34" fill="none"/>
+</svg>
